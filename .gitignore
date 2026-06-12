@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+env/
+../.venv/
+.env/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# PyCharm
+.DS_Store
